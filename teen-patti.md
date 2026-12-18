@@ -25,4 +25,4 @@ In casino and live dealer versions, players usually compete against the dealer i
 
 ## Where to play
 
-Teen Patti and other card games can be found on [Win2Chill](https://win2chill.com/en/). Set your limits in advance and treat it as entertainment.
+Teen Patti and other card games can be found on [888Starz](https://888starz.bet/en). Set your limits in advance and treat it as entertainment.
